@@ -1,0 +1,71 @@
+{
+  "version": 2,
+  "total": 6078,
+  "shards": [
+    {
+      "file": "shard-00.json",
+      "startId": 10000,
+      "count": 500
+    },
+    {
+      "file": "shard-01.json",
+      "startId": 10500,
+      "count": 500
+    },
+    {
+      "file": "shard-02.json",
+      "startId": 11000,
+      "count": 500
+    },
+    {
+      "file": "shard-03.json",
+      "startId": 11500,
+      "count": 500
+    },
+    {
+      "file": "shard-04.json",
+      "startId": 12000,
+      "count": 500
+    },
+    {
+      "file": "shard-05.json",
+      "startId": 12500,
+      "count": 500
+    },
+    {
+      "file": "shard-06.json",
+      "startId": 13000,
+      "count": 500
+    },
+    {
+      "file": "shard-07.json",
+      "startId": 13500,
+      "count": 500
+    },
+    {
+      "file": "shard-08.json",
+      "startId": 14000,
+      "count": 500
+    },
+    {
+      "file": "shard-09.json",
+      "startId": 14500,
+      "count": 500
+    },
+    {
+      "file": "shard-10.json",
+      "startId": 15000,
+      "count": 500
+    },
+    {
+      "file": "shard-11.json",
+      "startId": 15500,
+      "count": 500
+    },
+    {
+      "file": "shard-12.json",
+      "startId": 16000,
+      "count": 78
+    }
+  ]
+}
