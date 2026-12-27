@@ -1,0 +1,5 @@
+User-Agent: *
+User-Agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://blq.zone/sitemap.xml
