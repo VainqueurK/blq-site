@@ -1,1 +1,0 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,951507,i=>{"use strict";i.s(["default",()=>e]);var t=i.i(896313),c=i.i(840503);function e(i){let{className:e="privacy-inline"}=i;return(0,t.jsx)("button",{className:e,onClick:c.openPrivacyChoices,type:"button",children:"Privacy choices"})}}]);
