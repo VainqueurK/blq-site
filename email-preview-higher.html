@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en-IE">
 <head>
   <meta charset="utf-8">
@@ -24,10 +24,12 @@
       .sheet { width: 100% !important; max-width: 100% !important; }
       .pad { padding-left: 20px !important; padding-right: 20px !important; }
       .h1 { font-size: 34px !important; line-height: 1.05 !important; }
-      .h2 { font-size: 29px !important; line-height: 1.08 !important; }
+      .h2 { font-size: 28px !important; line-height: 1.08 !important; }
       .lead { font-size: 16px !important; }
       .cta-btn { font-size: 16px !important; padding: 17px 18px !important; }
       .photo-col { display: block !important; width: 100% !important; padding: 0 0 14px 0 !important; }
+      .meta-right { display: none !important; }
+      .pull-col { display: block !important; width: 100% !important; padding: 3px 0 !important; text-align: left !important; }
     }
   </style>
 </head>
@@ -39,31 +41,71 @@
     <tr>
       <td align="center" class="outer" style="padding:20px 10px 44px">
 
-        <!-- ONE CONTINUOUS SEAMLESS ART POSTER EMAIL (ZERO BOX SEAMS + BULLETPROOF NO-IMAGE FALLBACK) -->
-        <table role="presentation" class="sheet" width="600" cellspacing="0" cellpadding="0" border="0" bgcolor="#ff5a1f" style="width:100%;max-width:600px;background-color:#ff5a1f;overflow:hidden">
+        <!-- ONE CONTINUOUS SEAMLESS EDITORIAL ZINE POSTER (ZERO BOX SEAMS + BULLETPROOF NO-IMAGE FALLBACK) -->
+        <table role="presentation" class="sheet" width="600" cellspacing="0" cellpadding="0" border="0" bgcolor="#ff5a1f" style="width:100%;max-width:600px;background-color:#ff5a1f;overflow:hidden;border:2px solid #25133b">
 
-          <!-- 1. SEAMLESS FULL-BLEED HIGHER HOMEPAGE HERO (Styled alt fallback if images are blocked!) -->
+          <!-- 0. ZINE ISSUE MASTHEAD BAR (Instant visual craft + immediate click for 2-second scanners) -->
+          <tr>
+            <td bgcolor="#110804" style="padding:11px 22px;background-color:#110804;border-bottom:2px solid #2b1409">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                <tr>
+                  <td align="left" style="font-family:'Courier New',Courier,monospace;font-size:10.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#fff7eb">
+                    BLQ. GALWAY &middot; ISSUE 02
+                  </td>
+                  <td align="right" style="font-family:'Courier New',Courier,monospace;font-size:10.5px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#ff7b47">
+                    <a href="https://blq.zone/higher/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=higher-launch&amp;utm_content=masthead" style="color:#ff7b47;text-decoration:none">PLAY HIGHER FREE &rarr;</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 1. SEAMLESS FULL-BLEED HIGHER HOMEPAGE HERO (Styled alt fallback if images are blocked) -->
           <tr>
             <td bgcolor="#210c08" style="padding:0;background-color:#210c08;line-height:0;font-size:0">
               <a href="https://blq.zone/higher/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=higher-launch&amp;utm_content=hero" style="display:block;text-decoration:none;color:#fff8ec">
-                <img src="http://localhost:3000/higher/email-v5-home-hero.png?v=6" width="600" alt="BLQ. HIGHER Â· Rarer answers fly higher. Customise your bird and play free at blq.zone/higher" style="display:block;width:100%;max-width:600px;height:auto;border:0;background-color:#210c08;color:#fff8ec;font-family:Georgia,'Times New Roman',serif;font-size:28px;font-weight:700;line-height:1.25;text-align:center">
+                <img src="https://blq.zone/higher/email-v5-home-hero.png" width="600" alt="BLQ. HIGHER · Rarer answers fly higher. Customise your bird and play free at blq.zone/higher" style="display:block;width:100%;max-width:600px;height:auto;border:0;background-color:#210c08;color:#fff8ec;font-family:Georgia,'Times New Roman',serif;font-size:28px;font-weight:700;line-height:1.25;text-align:center">
               </a>
+            </td>
+          </tr>
+
+          <!-- Plate 01 Zine Caption Strip -->
+          <tr>
+            <td bgcolor="#110804" style="padding:9px 22px;background-color:#110804;border-top:2px solid #110804;border-bottom:2px solid #110804">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                <tr>
+                  <td align="left" style="font-family:'Courier New',Courier,monospace;font-size:10px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#ffd54f">
+                    PLATE 01 / SOLO, DAILY &amp; 90S TIMED
+                  </td>
+                  <td align="right" class="meta-right" style="font-family:'Courier New',Courier,monospace;font-size:10px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#d6c6b8">
+                    NO APP &middot; NO SIGN-UP
+                  </td>
+                </tr>
+              </table>
             </td>
           </tr>
 
           <!-- 2. ACT I: BRILLIANT BLQ ORANGE EDITORIAL COPY + JET-INK PILL CTA -->
           <tr>
-            <td class="pad" bgcolor="#ff5a1f" style="padding:20px 36px 28px;background-color:#ff5a1f;text-align:left">
+            <td class="pad" bgcolor="#ff5a1f" style="padding:26px 36px 30px;background-color:#ff5a1f;text-align:left">
               <p style="margin:0 0 12px;font-family:'Courier New',Courier,monospace;font-size:11.5px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#110804">
-                BLQ. GALWAY &middot; HIGHER IS OPEN FOR BUSINESS
+                HIGHER IS OPEN FOR BUSINESS
               </p>
               <h1 class="h1" style="margin:0 0 16px;font-family:Georgia,'Times New Roman',serif;font-size:43px;font-weight:400;line-height:1.04;letter-spacing:-1.2px;color:#110804">
                 Everyone says &ldquo;chips.&rdquo;<br>
                 Say <em style="color:#fff8ec;font-style:italic">&ldquo;suya&rdquo;</em> and watch the room lose it.
               </h1>
-              <p class="lead" style="margin:0 0 26px;font-size:17px;font-weight:500;line-height:1.55;color:#210c04">
-                Still on the sofa? Good. Our free browser word-racing game is live. Same question, up to eight friends, rarer answers fly higher. No app and no sign-up to jump in.
+              <p class="lead" style="margin:0 0 20px;font-size:17px;font-weight:500;line-height:1.55;color:#210c04">
+                Still on the sofa? Good. Our free browser word-racing game is live. Same prompt, up to eight friends, rarer answers fly higher. Jump straight in with zero download.
               </p>
+
+              <!-- 3-Fact Micro Strip -->
+              <p style="margin:0 0 24px;font-family:'Courier New',Courier,monospace;font-size:11px;font-weight:900;letter-spacing:0.9px;text-transform:uppercase;color:#110804">
+                <span style="display:inline-block;padding:5px 10px;margin:0 6px 6px 0;background-color:#fff7eb;border:2px solid #110804;border-radius:999px">FREE IN BROWSER</span>
+                <span style="display:inline-block;padding:5px 10px;margin:0 6px 6px 0;background-color:#fff7eb;border:2px solid #110804;border-radius:999px">2 TO 8 LIVE</span>
+                <span style="display:inline-block;padding:5px 10px;margin:0 0 6px 0;background-color:#fff7eb;border:2px solid #110804;border-radius:999px">450+ PROMPTS</span>
+              </p>
+
               <a class="cta-btn" href="https://blq.zone/higher/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=higher-launch&amp;utm_content=primary-cta" style="display:block;width:100%;padding:19px 28px;background-color:#110804;border:2.5px solid #110804;border-radius:999px;box-shadow:0 5px 0 #fff8ec;font-family:'Arial Black',Helvetica,Arial,sans-serif;font-size:18px;font-weight:900;letter-spacing:0.4px;text-transform:uppercase;color:#fff8ec;text-decoration:none;text-align:center">
                 Play Higher Free &nbsp;&rarr;
               </a>
@@ -74,37 +116,67 @@
             </td>
           </tr>
 
-          <!-- 3. SEAMLESS ORANGE-TO-PURPLE DISSOLVE -> REAL 3D LOW-POLY GROUP RACE SCENE -->
+          <!-- 3. SEAMLESS ORANGE-TO-PURPLE DISSOLVE -> REAL GROUP RACE SCENE -->
           <tr>
             <td bgcolor="#160828" style="padding:0;background-color:#160828;line-height:0;font-size:0">
               <a href="https://blq.zone/higher/race/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=higher-launch&amp;utm_content=group-scene" style="display:block;text-decoration:none;color:#fff8ec">
-                <img src="http://localhost:3000/higher/email-v5-purple-group.png?v=6" width="600" alt="2 to 8 Live Room: Biggest lie told in the group chat? Tobi says 'on my way' (+20m). Ciara says 'just one drink' (+45m). Dami says 'sending the Revolut now' (+225m) and takes #1." style="display:block;width:100%;max-width:600px;height:auto;border:0;background-color:#160828;color:#fff8ec;font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:700;line-height:1.35;text-align:center">
+                <img src="https://blq.zone/higher/email-v5-purple-group.png" width="600" alt="2 to 8 Live Room: Biggest lie told in the group chat? Tobi says 'on my way' (+20m). Ciara says 'just one drink' (+45m). Dami says 'sending the Revolut now' (+225m) and takes #1." style="display:block;width:100%;max-width:600px;height:auto;border:0;background-color:#160828;color:#fff8ec;font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:700;line-height:1.35;text-align:center">
               </a>
             </td>
           </tr>
 
-          <!-- 4. ACT II: TACTILE CREAM FLASHCARD PROMPTS POPPING OFF DEEP TWILIGHT PURPLE -->
+          <!-- Plate 02 Zine Caption Strip -->
           <tr>
-            <td class="pad" bgcolor="#090512" style="padding:18px 36px 38px;background-color:#090512;color:#fff8ec">
+            <td bgcolor="#140826" style="padding:9px 22px;background-color:#140826;border-top:2px solid #2a144a;border-bottom:2px solid #2a144a">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                <tr>
+                  <td align="left" style="font-family:'Courier New',Courier,monospace;font-size:10px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#c996ff">
+                    PLATE 02 / CHALLENGE FRIENDS &middot; GALWAY AFTER HOURS
+                  </td>
+                  <td align="right" class="meta-right" style="font-family:'Courier New',Courier,monospace;font-size:10px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#a896c2">
+                    20S CHAT AFTER EVERY ROUND
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 4. ACT II: TACTILE CREAM FLASHCARD PROMPTS WITH OBVIOUS VS RARE PULL CONTRAST -->
+          <tr>
+            <td class="pad" bgcolor="#090512" style="padding:26px 36px 38px;background-color:#090512;color:#fff8ec">
               <p style="margin:0 0 10px;font-family:'Courier New',Courier,monospace;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#ff8e53">
-                450+ REAL PROMPTS &middot; SLANG &amp; TYPOS COUNT
+                HOW THE SCORING WORKS &middot; SLANG &amp; TYPOS COUNT
               </p>
               <h2 class="h2" style="margin:0 0 22px;font-family:Georgia,'Times New Roman',serif;font-size:32px;font-weight:400;line-height:1.1;letter-spacing:-0.8px;color:#fff8ec">
                 Built for our crowd, not a corporate trivia pack.
               </h2>
 
-              <!-- 3 Tactile Warm-Cream Editorial Prompt Cards with Bold Ink Borders & Vibrant Offset Shadows -->
+              <!-- 3 Tactile Warm-Cream Editorial Prompt Cards with Obvious vs Rare Pull Scoring Strips -->
               <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
                 <tr>
-                  <td style="padding-bottom:14px">
+                  <td style="padding-bottom:15px">
                     <a href="https://blq.zone/higher/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=higher-launch&amp;utm_content=prompt-1" style="display:block;text-decoration:none">
-                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#fff7eb" style="background-color:#fff7eb;border:2.5px solid #110804;border-radius:16px;box-shadow:0 5px 0 #ff5a1f">
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#fff7eb" style="background-color:#fff7eb;border:2.5px solid #110804;border-radius:16px;box-shadow:0 5px 0 #ff5a1f;overflow:hidden">
                         <tr>
-                          <td width="54" valign="middle" align="center" style="padding:14px 0 14px 14px">
+                          <td width="54" valign="top" align="center" style="padding:16px 0 12px 14px">
                             <span style="display:inline-block;padding:6px 10px;background-color:#ff5a1f;border:2px solid #110804;border-radius:10px;font-family:'Courier New',Courier,monospace;font-size:12px;font-weight:900;color:#110804">01</span>
                           </td>
-                          <td valign="middle" style="padding:15px 18px 15px 10px;font-family:Georgia,'Times New Roman',serif;font-size:18px;font-weight:400;line-height:1.3;color:#110804">
+                          <td valign="middle" style="padding:15px 18px 12px 10px;font-family:Georgia,'Times New Roman',serif;font-size:18px;font-weight:400;line-height:1.3;color:#110804">
                             &ldquo;A gift relatives back home ALWAYS expect from Ireland.&rdquo;
+                          </td>
+                        </tr>
+                        <tr>
+                          <td colspan="2" bgcolor="#f5e8d4" style="padding:9px 16px;background-color:#f5e8d4;border-top:1.5px dashed #c7b49b">
+                            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                              <tr>
+                                <td class="pull-col" align="left" style="font-family:'Courier New',Courier,monospace;font-size:11px;font-weight:800;color:#7a6652">
+                                  OBVIOUS: chocolates (+20m)
+                                </td>
+                                <td class="pull-col" align="right" style="font-family:'Courier New',Courier,monospace;font-size:11px;font-weight:900;color:#d93f0b">
+                                  RARE PULL: Barry&rsquo;s Tea tin (+225m)
+                                </td>
+                              </tr>
+                            </table>
                           </td>
                         </tr>
                       </table>
@@ -112,15 +184,29 @@
                   </td>
                 </tr>
                 <tr>
-                  <td style="padding-bottom:14px">
+                  <td style="padding-bottom:15px">
                     <a href="https://blq.zone/higher/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=higher-launch&amp;utm_content=prompt-2" style="display:block;text-decoration:none">
-                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#fff7eb" style="background-color:#fff7eb;border:2.5px solid #110804;border-radius:16px;box-shadow:0 5px 0 #b97cff">
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#fff7eb" style="background-color:#fff7eb;border:2.5px solid #110804;border-radius:16px;box-shadow:0 5px 0 #b97cff;overflow:hidden">
                         <tr>
-                          <td width="54" valign="middle" align="center" style="padding:14px 0 14px 14px">
+                          <td width="54" valign="top" align="center" style="padding:16px 0 12px 14px">
                             <span style="display:inline-block;padding:6px 10px;background-color:#b97cff;border:2px solid #110804;border-radius:10px;font-family:'Courier New',Courier,monospace;font-size:12px;font-weight:900;color:#110804">02</span>
                           </td>
-                          <td valign="middle" style="padding:15px 18px 15px 10px;font-family:Georgia,'Times New Roman',serif;font-size:18px;font-weight:400;line-height:1.3;color:#110804">
+                          <td valign="middle" style="padding:15px 18px 12px 10px;font-family:Georgia,'Times New Roman',serif;font-size:18px;font-weight:400;line-height:1.3;color:#110804">
                             &ldquo;An excuse for turning up 40 minutes late to pres.&rdquo;
+                          </td>
+                        </tr>
+                        <tr>
+                          <td colspan="2" bgcolor="#f5e8d4" style="padding:9px 16px;background-color:#f5e8d4;border-top:1.5px dashed #c7b49b">
+                            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                              <tr>
+                                <td class="pull-col" align="left" style="font-family:'Courier New',Courier,monospace;font-size:11px;font-weight:800;color:#7a6652">
+                                  OBVIOUS: traffic (+20m)
+                                </td>
+                                <td class="pull-col" align="right" style="font-family:'Courier New',Courier,monospace;font-size:11px;font-weight:900;color:#6c2bd9">
+                                  RARE PULL: lost my charger (+225m)
+                                </td>
+                              </tr>
+                            </table>
                           </td>
                         </tr>
                       </table>
@@ -130,13 +216,27 @@
                 <tr>
                   <td>
                     <a href="https://blq.zone/higher/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=higher-launch&amp;utm_content=prompt-3" style="display:block;text-decoration:none">
-                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#fff7eb" style="background-color:#fff7eb;border:2.5px solid #110804;border-radius:16px;box-shadow:0 5px 0 #ffd54f">
+                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#fff7eb" style="background-color:#fff7eb;border:2.5px solid #110804;border-radius:16px;box-shadow:0 5px 0 #ffd54f;overflow:hidden">
                         <tr>
-                          <td width="54" valign="middle" align="center" style="padding:14px 0 14px 14px">
+                          <td width="54" valign="top" align="center" style="padding:16px 0 12px 14px">
                             <span style="display:inline-block;padding:6px 10px;background-color:#ffd54f;border:2px solid #110804;border-radius:10px;font-family:'Courier New',Courier,monospace;font-size:12px;font-weight:900;color:#110804">03</span>
                           </td>
-                          <td valign="middle" style="padding:15px 18px 15px 10px;font-family:Georgia,'Times New Roman',serif;font-size:18px;font-weight:400;line-height:1.3;color:#110804">
+                          <td valign="middle" style="padding:15px 18px 12px 10px;font-family:Georgia,'Times New Roman',serif;font-size:18px;font-weight:400;line-height:1.3;color:#110804">
                             &ldquo;Something a Galway seagull would fight you for.&rdquo;
+                          </td>
+                        </tr>
+                        <tr>
+                          <td colspan="2" bgcolor="#f5e8d4" style="padding:9px 16px;background-color:#f5e8d4;border-top:1.5px dashed #c7b49b">
+                            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                              <tr>
+                                <td class="pull-col" align="left" style="font-family:'Courier New',Courier,monospace;font-size:11px;font-weight:800;color:#7a6652">
+                                  OBVIOUS: chips (+20m)
+                                </td>
+                                <td class="pull-col" align="right" style="font-family:'Courier New',Courier,monospace;font-size:11px;font-weight:900;color:#996500">
+                                  RARE PULL: Supermac&rsquo;s curry cheese (+225m)
+                                </td>
+                              </tr>
+                            </table>
                           </td>
                         </tr>
                       </table>
@@ -146,16 +246,16 @@
               </table>
 
               <p style="margin:22px 0 0;font-size:15px;line-height:1.58;color:#d6c6e6">
-                Customise your bird, play Solo, Daily, or 90-second Timed, or drag seven friends into a live room where every round ends in a 20-second group chat.
+                Customise your bird, play Solo, Daily, or 90-second Timed, or drag seven friends into a live room with custom share posters and a 20-second group chat after every round.
               </p>
             </td>
           </tr>
 
-          <!-- 5. ACT III: COLOUR-THEORY BRIDGE INTO BLQ LIVE IN GALWAY (INSIDER / ALREADY ON THE LIST!) -->
+          <!-- 5. ACT III: COLOUR-THEORY BRIDGE INTO BLQ LIVE IN GALWAY (INSIDER / ALREADY ON THE LIST) -->
           <tr>
             <td class="pad" bgcolor="#1a0905" style="padding:36px 36px 38px;background:linear-gradient(180deg,#090512 0%,#240c18 22%,#1a0905 100%);background-color:#1a0905;color:#fff8ec">
 
-              <!-- Tactile Insider Status Pill (They're ALREADY on the waitlist!) -->
+              <!-- Tactile Insider Status Pill (They are ALREADY on the waitlist) -->
               <p style="margin:0 0 18px">
                 <span style="display:inline-block;background-color:#ff5a1f;border:2px solid #fff7eb;border-radius:999px;padding:7px 14px;font-family:'Courier New',Courier,monospace;font-size:11px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase;color:#110804">&#9733; YOU&rsquo;RE ON THE LIST &middot; BLQ LIVE COMING SOON</span>
               </p>
@@ -176,7 +276,7 @@
                       <tr>
                         <td style="padding:7px 7px 0">
                           <a href="https://blq.zone/higher/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=higher-launch&amp;utm_content=photo-huddle" style="display:block;text-decoration:none">
-                            <img src="http://localhost:3000/plates/first-night-huddle.jpg" width="240" alt="Friends in a Galway pub laughing together around one phone playing Higher." style="display:block;width:100%;height:auto;border:1.5px solid #110804;border-radius:8px;background-color:#210c08;color:#fff7eb;font-size:13px;line-height:1.4">
+                            <img src="https://blq.zone/plates/first-night-huddle.jpg" width="240" alt="Friends in a Galway pub laughing together around one phone playing Higher." style="display:block;width:100%;height:auto;border:1.5px solid #110804;border-radius:8px;background-color:#210c08;color:#fff7eb;font-size:13px;line-height:1.4">
                           </a>
                         </td>
                       </tr>
@@ -192,7 +292,7 @@
                       <tr>
                         <td style="padding:7px 7px 0">
                           <a href="https://blq.zone/higher/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=higher-launch&amp;utm_content=photo-floor" style="display:block;text-decoration:none">
-                            <img src="http://localhost:3000/plates/first-night-floor.jpg" width="240" alt="BLQ Galway dancefloor packed with friends celebrating during the DJ set." style="display:block;width:100%;height:auto;border:1.5px solid #110804;border-radius:8px;background-color:#210c08;color:#fff7eb;font-size:13px;line-height:1.4">
+                            <img src="https://blq.zone/plates/first-night-floor.jpg" width="240" alt="BLQ Galway dancefloor packed with friends celebrating during the DJ set." style="display:block;width:100%;height:auto;border:1.5px solid #110804;border-radius:8px;background-color:#210c08;color:#fff7eb;font-size:13px;line-height:1.4">
                           </a>
                         </td>
                       </tr>
@@ -206,12 +306,12 @@
                 </tr>
               </table>
 
-              <!-- Signature Tactile Pill CTA matching Top Hero Craft (Warm up with your crew!) -->
+              <!-- Signature Tactile Pill CTA matching Top Hero Craft (Warm up with your crew) -->
               <a class="cta-btn" href="https://blq.zone/higher/race/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=higher-launch&amp;utm_content=bottom-cta" style="display:block;width:100%;padding:19px 24px;background-color:#ff5a1f;border:2.5px solid #110804;border-radius:999px;box-shadow:0 5px 0 #fff7eb;font-family:'Arial Black',Helvetica,Arial,sans-serif;font-size:17px;font-weight:900;letter-spacing:0.4px;text-transform:uppercase;color:#110804;text-decoration:none;text-align:center">
                 Warm Up With Your Crew &nbsp;&rarr;
               </a>
-              <p style="margin:15px 0 0;text-align:center;font-family:'Courier New',Courier,monospace;font-size:11px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;color:#bba695">
-                FREE IN YOUR BROWSER &middot; BLQ.ZONE/HIGHER
+              <p style="margin:16px 0 0;text-align:center;font-family:'Courier New',Courier,monospace;font-size:11px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;color:#d6c0ae">
+                OR <a href="https://blq.zone/higher/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=higher-launch&amp;utm_content=bottom-solo" style="color:#fff7eb;text-decoration:underline;text-underline-offset:3px">PLAY SOLO RIGHT NOW</a> &middot; BLQ.ZONE/HIGHER
               </p>
             </td>
           </tr>
@@ -232,4 +332,3 @@
   </table>
 </body>
 </html>
-

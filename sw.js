@@ -1,7 +1,7 @@
 // BLQ HQ service worker: keeps the shell installable and usable offline.
 // Pages are network-first so a new deploy is picked up on the next visit; hashed build
 // assets are cache-first because their names already change with every release.
-const VERSION = 'blq-v3';
+const VERSION = 'blq-v4';
 const CACHE = 'blq-' + VERSION;
 const BASE = new URL(self.registration.scope).pathname;
 // Install without replaying the homepage and HQ downloads on a cold public visit.
