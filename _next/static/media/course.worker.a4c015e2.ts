@@ -32,7 +32,7 @@ scope.onmessage = (event: MessageEvent<InitMessage | ClearMessage | DrawMessage>
   const message = event.data;
   if (message.type === 'init') {
     canvas = message.canvas;
-    ctx = canvas.getContext('2d');
+    ctx = canvas.getContext('2d', {alpha: false});
     if (!ctx) return;
     const tile = new OffscreenCanvas(8, 8);
     const tileCtx = tile.getContext('2d');
@@ -58,7 +58,6 @@ scope.onmessage = (event: MessageEvent<InitMessage | ClearMessage | DrawMessage>
     canvas.height = pxH;
   }
   ctx.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
-  ctx.clearRect(0, 0, message.w, message.h);
   render(
     message.w,
     message.h,
