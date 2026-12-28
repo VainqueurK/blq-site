@@ -2,25 +2,201 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="color-scheme" content="dark">
-  <title>BLQ / Offline</title>
+  <title>BLQ · Reconnecting</title>
   <style>
-    html,body{margin:0;min-height:100%;background:#0a0705;color:#faf4ec;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
-    main{display:flex;flex-direction:column;justify-content:center;min-height:100vh;max-width:34rem;margin:0 auto;padding:2rem}
-    strong{font-size:2rem;letter-spacing:-.06em}
-    strong span{color:#ff5a1f}
-    p{line-height:1.65;color:#c8bdb0;margin:.75rem 0}
-    a{display:inline-block;margin-top:1.25rem;padding:.85rem 1.1rem;background:#ff5a1f;color:#1b0d06;font-weight:800;text-decoration:none}
+    :root {
+      --ink: #090512;
+      --paper: #fff7eb;
+      --orange: #ff591d;
+      --muted: #5a4638;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      min-height: 100dvh;
+      background:
+        radial-gradient(circle at 50% 18%, rgba(255, 89, 29, 0.22), transparent 54%),
+        radial-gradient(rgba(255, 116, 46, 0.12) 1px, transparent 1px) 0 0 / 10px 10px,
+        var(--ink);
+      color: var(--paper);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+    }
+    .card {
+      width: min(100%, 420px);
+      background: var(--paper);
+      color: var(--ink);
+      border: 3px solid #120905;
+      border-radius: 24px;
+      padding: 28px 24px 24px;
+      box-shadow: 0 7px 0 #120905, 0 24px 60px rgba(0, 0, 0, 0.55);
+      text-align: left;
+    }
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .brand {
+      font-size: 28px;
+      font-weight: 950;
+      letter-spacing: -0.06em;
+      line-height: 1;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand span { color: var(--orange); }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 2px solid #120905;
+      background: #fff0db;
+      font: 800 11px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--orange);
+      animation: pulse 1.3s ease-in-out infinite;
+    }
+    .pill[data-live="true"] .dot { background: #16a34a; animation: none; }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(0.65); opacity: 0.45; }
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(26px, 7vw, 34px);
+      font-weight: 950;
+      letter-spacing: -0.045em;
+      line-height: 0.98;
+    }
+    p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
+      font-weight: 600;
+    }
+    .actions {
+      display: grid;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 16px;
+      border-radius: 14px;
+      border: 2.5px solid #120905;
+      font: 900 15px/1 system-ui, -apple-system, "Segoe UI", sans-serif;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 120ms ease;
+    }
+    .btn:active { transform: translateY(2px); }
+    .primary {
+      background: var(--orange);
+      color: #120905;
+      box-shadow: 0 4px 0 #120905;
+    }
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .secondary {
+      background: #120905;
+      color: var(--paper);
+      box-shadow: 0 4px 0 rgba(18, 9, 5, 0.35);
+    }
+    .ghost {
+      background: #f5e8d6;
+      color: var(--ink);
+      box-shadow: 0 4px 0 #120905;
+    }
+    .status {
+      margin: 14px 0 0;
+      font: 700 12px/1.35 ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--muted);
+      text-align: center;
+    }
   </style>
 </head>
 <body>
-  <main>
-    <strong>BLQ<span>®</span></strong>
-    <h1>You are offline</h1>
-    <p>The last page you opened is still on this device. Anything you write is kept and will sync when the connection returns.</p>
-    <p>Reconnect, then reopen HQ to carry on.</p>
-    <a href="./hq/">Try HQ again</a>
+  <main class="card" role="main">
+    <div class="top">
+      <a class="brand" href="/">BLQ<span>.</span></a>
+      <span class="pill" id="pill"><i class="dot" aria-hidden="true"></i><span id="pill-text">Reconnecting</span></span>
+    </div>
+    <h1>Signal dropped for a second.</h1>
+    <p>We’ll bring your page straight back automatically as soon as you’re back online, or you can jump back to BLQ Home right now.</p>
+    <div class="actions">
+      <button type="button" class="btn primary" id="retry-btn">Try again now</button>
+      <div class="row">
+        <a class="btn secondary" href="/">BLQ Home</a>
+        <a class="btn ghost" href="/higher/">Play Higher</a>
+      </div>
+    </div>
+    <p class="status" id="status" aria-live="polite">Checking connection automatically…</p>
   </main>
+  <script>
+    (function () {
+      var pill = document.getElementById('pill');
+      var pillText = document.getElementById('pill-text');
+      var status = document.getElementById('status');
+      var retryBtn = document.getElementById('retry-btn');
+      var checking = false;
+
+      async function recover(manual) {
+        if (checking) return;
+        checking = true;
+        if (manual) status.textContent = 'Checking connection…';
+        try {
+          var target = window.location.pathname === '/offline.html' ? '/' : window.location.href;
+          var res = await fetch(target, { method: 'HEAD', cache: 'no-store' });
+          if (res.ok || res.status === 304) {
+            pill.setAttribute('data-live', 'true');
+            pillText.textContent = 'Back online';
+            status.textContent = 'Connection restored — loading…';
+            window.location.replace(target);
+            return;
+          }
+          // If the requested path itself is gone (404), send cleanly to BLQ Home instead of trapping the user
+          if (res.status === 404) {
+            window.location.replace('/');
+            return;
+          }
+        } catch (e) {}
+        checking = false;
+        if (manual) {
+          status.textContent = 'Still offline — keeping watch and retrying automatically…';
+        }
+      }
+
+      retryBtn.addEventListener('click', function () { recover(true); });
+      window.addEventListener('online', function () { recover(false); });
+      setInterval(function () {
+        if (navigator.onLine !== false) recover(false);
+      }, 3000);
+      setTimeout(function () { recover(false); }, 1200);
+    })();
+  </script>
 </body>
 </html>
