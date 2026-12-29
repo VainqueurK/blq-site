@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[3525],{63525:(e,s,u)=>{u.r(s),u.d(s,{default:()=>t});var n=u(48127),r=u(8028);function t(e){let{children:s}=e;return(0,n.jsx)(r.s,{children:s})}}}]);
