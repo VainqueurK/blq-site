@@ -1,16 +1,21 @@
 // BLQ HQ service worker: keeps the shell installable and usable offline.
 // Pages are network-first so a new deploy is picked up on the next visit; hashed build
 // assets are cache-first because their names already change with every release.
-const VERSION = 'blq-v4';
+const VERSION = 'blq-v5';
 const CACHE = 'blq-' + VERSION;
 const BASE = new URL(self.registration.scope).pathname;
 // Install without replaying the homepage and HQ downloads on a cold public visit.
+// Pre-cache /higher/ so Solo Flight Mode loads even if opened directly in Airplane Mode!
 const OFFLINE = BASE + 'offline.html';
+const HIGHER_SHELL = BASE + 'higher/';
 
 self.addEventListener('install', event => {
   event.waitUntil(
     caches.open(CACHE).then(async cache => {
-      await cache.add(OFFLINE).catch(() => {});
+      await Promise.all([
+        cache.add(OFFLINE).catch(() => {}),
+        cache.add(HIGHER_SHELL).catch(() => {}),
+      ]);
       await self.skipWaiting();
     }),
   );
