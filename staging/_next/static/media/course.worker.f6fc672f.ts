@@ -29,6 +29,7 @@ let render: ReturnType<typeof createCourse> | null = null;
 
 const scope = self as unknown as {
   onmessage: ((event: MessageEvent<InitMessage | ClearMessage | DrawMessage>) => void) | null;
+  postMessage: (message: {type: 'done'}) => void;
 };
 scope.onmessage = (event: MessageEvent<InitMessage | ClearMessage | DrawMessage>) => {
   const message = event.data;
@@ -46,10 +47,14 @@ scope.onmessage = (event: MessageEvent<InitMessage | ClearMessage | DrawMessage>
     render = createCourse(ctx as unknown as Brush, dots);
     return;
   }
-  if (!canvas || !ctx || !render) return;
+  if (!canvas || !ctx || !render) {
+    scope.postMessage({type: 'done'});
+    return;
+  }
   if (message.type === 'clear') {
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.clearRect(0, 0, canvas.width, canvas.height);
+    scope.postMessage({type: 'done'});
     return;
   }
   const pixelRatio = Math.min(3, Math.max(1, message.dpr));
@@ -75,6 +80,7 @@ scope.onmessage = (event: MessageEvent<InitMessage | ClearMessage | DrawMessage>
     message.markers,
     message.encore,
   );
+  scope.postMessage({type: 'done'});
 };
 
 export {};
